@@ -1,9 +1,9 @@
 ***
 
-# 🚀 PolyConvert Pro AI
+# 🚀 PolyConvert
 **The Ultimate Universal File Intelligence & Conversion Suite**
 
-PolyConvert Pro AI is a modular, high-performance desktop application designed to identify, preview, and convert over 50+ file formats. Built with a **Plugin-Based Architecture**, it integrates local AI for speech-to-text, OCR for image-to-data, 3D modeling support, and professional-grade multimedia engines.
+PolyConvert is a modular, high-performance desktop application designed to identify, preview, and convert over 50+ file formats. Built with a **Plugin-Based Architecture**, it integrates local AI for speech-to-text, OCR for image-to-data, 3D modeling support, and professional-grade multimedia engines.
 
 ![Version](https://img.shields.io/badge/version-3.5.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-brightgreen.svg)
