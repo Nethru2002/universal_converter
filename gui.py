@@ -15,7 +15,7 @@ class PolyConvertStudio(ctk.CTk):
         super().__init__()
 
         self.app_logic = UniversalConverter()
-        self.title("PolyConvert Studio Pro")
+        self.title("PolyConvert")
         self.geometry("1150x700")
 
         self.sidebar = ctk.CTkFrame(self, width=240, corner_radius=0)
